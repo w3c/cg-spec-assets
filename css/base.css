@@ -225,7 +225,7 @@
 
 	/* Progress indicator */
 	--progress-lines: var(--text);
-	--progress-complete: #485e31;
+	--progress-complete: #046704;
 
 	/* Usage guidance icons */
 	--icon--head: var(--text);
