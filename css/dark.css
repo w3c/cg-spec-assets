@@ -138,7 +138,7 @@ img { background: white; }
 	--box-table-text--head: var(--text);
 
 	/* Beta notice and incubation warning */
-	--notice-bg: red;
+	--notice-bg: #c28605;
 	--notice-text: white;
 
 	/* Warning (red) */
