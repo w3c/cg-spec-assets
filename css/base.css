@@ -186,7 +186,7 @@
 	--editedrec-bg: darkorange;
 
 	/* Beta notice and incubation warning */
-	--notice-bg: red;
+	--notice-bg: #c28605;
 	--notice-text: white;
 
 	/* Default box colors */
