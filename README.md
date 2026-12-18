@@ -4,10 +4,7 @@ Style sheets and scripts for W3C **Community Group specifications**.
 
 This is the CG counterpart to [w3c/tr-design](https://github.com/w3c/tr-design),
 which holds the assets for W3C Technical Reports. The design implemented here was
-developed and agreed in [w3c/cg-program](https://github.com/w3c/cg-program) — see
-[`proposals/spec-lifecycle.md`](https://github.com/w3c/cg-program/blob/main/proposals/spec-lifecycle.md)
-and [`beta-2026/cg-redesign-overview.md`](https://github.com/w3c/cg-program/blob/main/beta-2026/cg-redesign-overview.md)
-— and prototyped as the `spec-mockups/v13` mockups.
+developed and agreed in [w3c/cg-program](https://github.com/w3c/cg-program).
 
 ## Files
 
@@ -55,7 +52,7 @@ Notes on that markup:
 ## What the design covers
 
 Two document kinds and three maturity stages, per the
-[CG specification lifecycle](https://github.com/w3c/cg-program/blob/main/proposals/spec-lifecycle.md):
+[CG specification lifecycle](https://incubation.w3.org/specs/about/#activity-signals):
 
 - **Living specifications** — updated in place. Header box with the maturity tag,
   a four-state progress bar towards standardization (`.progress-list`), a browser
