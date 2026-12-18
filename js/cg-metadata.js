@@ -378,10 +378,12 @@
       "tr",
       {},
       el("td", { "data-label": "GitHub" }, Number.isInteger(github.stars)
-        ? link(github.starsUrl, icon("star", "icon--before"), String(github.stars))
+        ? link(github.starsUrl, icon("star", "icon--before"), String(github.stars),
+            el("span", { class: "visuallyhidden" }, " stars"))
         : missing()),
       el("td", { "data-label": "WebDX signals" }, Number.isInteger(signals.votes)
-        ? link(signals.url, icon("signal", "icon--before"), String(signals.votes))
+        ? link(signals.url, icon("signal", "icon--before"), String(signals.votes),
+            el("span", { class: "visuallyhidden" }, " upvotes"))
         : missing()),
       el("td", { "data-label": "Chrome Status" }, chromeStatus.label
         ? link(chromeStatus.url, icon("signal", "icon--before"), chromeStatus.label)
