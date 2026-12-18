@@ -294,8 +294,8 @@
      Its wording depends on what the document says it is, in the
      cg-spec-type and cg-spec-maturity <meta> elements. As in the generators'
      notice boxes, a snapshot is a snapshot whatever its maturity. */
-  var PROGRAMS_URL = 'https://github.com/w3c/cg-program/blob/main/beta-2026/w3c-programs.md';
-  var LIFECYCLE_URL = 'https://github.com/w3c/cg-program/blob/main/proposals/spec-lifecycle.md#maturity-stages';
+  var PROGRAMS_URL = 'https://incubation.w3.org/about/compare/';
+  var LIFECYCLE_URL = 'https://incubation.w3.org/specs/about/#activity-signals';
   var STATUS_BLOCK_FRAGMENT = '#top-status-block';
 
   function metaContent(name) {

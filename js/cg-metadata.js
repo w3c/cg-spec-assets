@@ -60,9 +60,9 @@
   const SNAPSHOT_REGIONS = new Set(["living-spec"]);
 
   const LIFECYCLE_URL =
-    "https://github.com/w3c/cg-program/blob/main/proposals/spec-lifecycle.md#progress-bar";
+    "https://incubation.w3.org/specs/about/#progress-bar";
   const PROGRAMS_URL =
-    "https://github.com/w3c/cg-program/blob/main/beta-2026/w3c-programs.md#living-specification-v-snapshot";
+    "https://incubation.w3.org/specs/about/#living-v-snapshot";
   const CLA_URL = "https://www.w3.org/community/about/process/cla/";
 
   const PROGRESS_STEPS = [
